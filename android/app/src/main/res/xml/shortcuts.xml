@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="new" android:enabled="true" android:icon="@drawable/shortcut_icon"
+        android:shortcutShortLabel="@string/shortcut_new" android:shortcutLongLabel="@string/shortcut_new">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.notenest.app"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://abusaeed-bd.github.io/notenest/?action=new" />
+    </shortcut>
+    <shortcut android:shortcutId="voice" android:enabled="true" android:icon="@drawable/shortcut_icon"
+        android:shortcutShortLabel="@string/shortcut_voice" android:shortcutLongLabel="@string/shortcut_voice">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.notenest.app"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://abusaeed-bd.github.io/notenest/?action=voice" />
+    </shortcut>
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/shortcut_icon"
+        android:shortcutShortLabel="@string/shortcut_search" android:shortcutLongLabel="@string/shortcut_search">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.notenest.app"
+            android:targetClass="com.google.androidbrowserhelper.trusted.LauncherActivity"
+            android:data="https://abusaeed-bd.github.io/notenest/?action=search" />
+    </shortcut>
+</shortcuts>

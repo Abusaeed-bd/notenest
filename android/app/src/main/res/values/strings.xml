@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoteNest</string>
+    <string name="launchUrl">https://abusaeed-bd.github.io/notenest/?source=twa</string>
+    <string name="providerAuthority">com.notenest.app.fileprovider</string>
+    <string name="assetStatements">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://abusaeed-bd.github.io\"}}]</string>
+    <string name="shareTarget">{\"action\":\"https://abusaeed-bd.github.io/notenest/\",\"method\":\"GET\",\"params\":{\"title\":\"share_title\",\"text\":\"share_text\",\"url\":\"share_url\"}}</string>
+    <string name="shortcut_new">New note</string>
+    <string name="shortcut_voice">Voice note</string>
+    <string name="shortcut_search">Search</string>
+</resources>

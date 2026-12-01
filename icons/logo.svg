@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><clipPath id="bowl"><path d="M112 310 Q256 350 400 310 Q394 430 256 430 Q118 430 112 310 Z"/></clipPath></defs>
+<rect width="512" height="512" fill="#F5B301"/>
+<path d="M176 96 H298 L346 144 V350 H176 Z" fill="#FFFFFF"/>
+<path d="M298 96 V144 H346 Z" fill="#D99A00"/>
+<path d="M218 280 V160 L304 280 V160" fill="none" stroke="#F5B301" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 310 Q256 350 400 310 Q394 430 256 430 Q118 430 112 310 Z" fill="#8F5718"/>
+<g clip-path="url(#bowl)" fill="none" stroke-linecap="round">
+<path d="M90 336 Q256 386 422 336" stroke="#B0711F" stroke-width="12"/>
+<path d="M90 362 Q256 410 422 362" stroke="#6B3F0E" stroke-width="10"/>
+<path d="M90 388 Q256 432 422 388" stroke="#B0711F" stroke-width="12"/>
+<path d="M150 330 L190 420 M220 340 L236 432 M292 340 L276 432 M362 330 L322 420" stroke="#6B3F0E" stroke-width="7"/>
+</g>
+<path d="M104 306 Q256 352 408 306" fill="none" stroke="#C8862B" stroke-width="18" stroke-linecap="round"/>
+<path d="M96 292 L136 318 M416 292 L376 318 M120 330 L100 344 M392 330 L412 344" stroke="#6B3F0E" stroke-width="9" stroke-linecap="round"/>
+</svg>

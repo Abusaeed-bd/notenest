@@ -1,0 +1,47 @@
+plugins { id 'com.android.application' }
+
+def env = System.getenv()
+def ksFile = env['KEYSTORE_FILE'] ? file(env['KEYSTORE_FILE']) : rootProject.file('notenest.keystore')
+
+android {
+    namespace 'com.notenest.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.notenest.app'
+        minSdk 21
+        targetSdk 34
+        versionCode (env['VERSION_CODE'] ? env['VERSION_CODE'].toInteger() : 1)
+        versionName (env['VERSION_NAME'] ?: '1.0')
+    }
+
+    signingConfigs {
+        release {
+            storeFile ksFile
+            storePassword env['KEYSTORE_PASSWORD'] ?: 'notenest123'
+            keyAlias env['KEY_ALIAS'] ?: 'notenest'
+            keyPassword env['KEY_PASSWORD'] ?: 'notenest123'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}

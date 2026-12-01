@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.notenest.app",
+    "sha256_cert_fingerprints": ["FE:DB:F6:9A:76:B1:7B:FA:E1:21:9A:79:28:91:D7:4B:D8:0A:84:D1:E8:1F:F2:D0:1D:49:17:FA:00:DD:8B:3F"]
+  }
+}]
